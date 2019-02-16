@@ -11,7 +11,7 @@ Important: The javascript must be in the above order.
 
 2. Drop in some example code:
 
-`import RX_UTILS_PKG:Factory;
+```import RX_UTILS_PKG:Factory;
 
 Function GetCalendar() Returns any
    Local any &Factory = create RX_UTILS_PKG:Factory();
@@ -34,4 +34,4 @@ End-Function;
 &Event.ClassName = "orange";
 &Calendar.Events.Push(&Event);
 
-MN_CALENDAR.HTMLAREA.Value = &Calendar.Draw();`
+MN_CALENDAR.HTMLAREA.Value = &Calendar.Draw();```
