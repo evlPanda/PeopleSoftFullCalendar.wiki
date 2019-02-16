@@ -36,6 +36,7 @@ End-Function;
 
 MN_CALENDAR.HTMLAREA.Value = &Calendar.Draw();```
 
+
 # Screenshots from a demo component:
 
 ![](https://i.imgur.com/sFPG7bI.png)
