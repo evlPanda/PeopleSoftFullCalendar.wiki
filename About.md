@@ -34,7 +34,8 @@ End-Function;
 &Event.ClassName = "orange";
 &Calendar.Events.Push(&Event);
 
-MN_CALENDAR.HTMLAREA.Value = &Calendar.Draw();```
+MN_CALENDAR.HTMLAREA.Value = &Calendar.Draw();
+'''
 
 
 # Screenshots from a demo component:
